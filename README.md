@@ -85,33 +85,7 @@ javac AircraftManager.java
 java AircraftManager
 ```
 
-## Приклад виконання
 
-```
-=== Демонстрація роботи з класом Aircraft ===
-
-1. Початковий масив літаків:
-[0] Aircraft{model='Boeing 737', capacity=189, speed=850.0 km/h, year=2015, airline='Ukraine International'}
-[1] Aircraft{model='Airbus A320', capacity=180, speed=840.0 km/h, year=2018, airline='Wizz Air'}
-[2] Aircraft{model='Boeing 777', capacity=396, speed=905.0 km/h, year=2020, airline='Turkish Airlines'}
-[3] Aircraft{model='Embraer E190', capacity=100, speed=830.0 km/h, year=2017, airline='LOT Polish Airlines'}
-[4] Aircraft{model='Airbus A330', capacity=335, speed=880.0 km/h, year=2019, airline='Lufthansa'}
-[5] Aircraft{model='Boeing 737', capacity=189, speed=860.0 km/h, year=2016, airline='Ryanair'}
-[6] Aircraft{model='ATR 72', capacity=78, speed=510.0 km/h, year=2021, airline='SkyUp Airlines'}
-
-2. Сортування масиву за пасажиромісткістю (зростання) та швидкістю (спадання):
-[0] Aircraft{model='ATR 72', capacity=78, speed=510.0 km/h, year=2021, airline='SkyUp Airlines'}
-[1] Aircraft{model='Embraer E190', capacity=100, speed=830.0 km/h, year=2017, airline='LOT Polish Airlines'}
-[2] Aircraft{model='Airbus A320', capacity=180, speed=840.0 km/h, year=2018, airline='Wizz Air'}
-[3] Aircraft{model='Boeing 737', capacity=189, speed=860.0 km/h, year=2016, airline='Ryanair'}
-[4] Aircraft{model='Boeing 737', capacity=189, speed=850.0 km/h, year=2015, airline='Ukraine International'}
-[5] Aircraft{model='Airbus A330', capacity=335, speed=880.0 km/h, year=2019, airline='Lufthansa'}
-[6] Aircraft{model='Boeing 777', capacity=396, speed=905.0 km/h, year=2020, airline='Turkish Airlines'}
-
-3. Пошук ідентичного об'єкта:
-Шуканий об'єкт: Aircraft{model='Boeing 737', capacity=189, speed=850.0 km/h, year=2015, airline='Ukraine International'}
-✓ Ідентичний об'єкт знайдено на позиції: 4
-```
 
 ## Особливості реалізації
 

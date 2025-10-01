@@ -6,7 +6,7 @@ import java.util.*;
  * Клас Airplane представляє літак з основними характеристиками
  * Варіант завдання: C11 = 2 - Клас літак
  *
- * @author Student
+ * @author Butkevych Yevhenii 
  * @version 1.0
  */
 class Airplane implements Comparable<Airplane> {
